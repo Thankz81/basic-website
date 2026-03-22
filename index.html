@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main">
+        <a class="logo" href="#">Site</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Hello, world</h1>
+        <p class="lead">
+          A simple starter page. Edit this text and add your own sections.
+        </p>
+        <a class="btn" href="#about">Learn more</a>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About</h2>
+        <p>
+          This is a static site: open <code>index.html</code> in your browser or
+          use a local server. Replace this block with your story, services, or
+          portfolio.
+        </p>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <h2>Contact</h2>
+        <p>
+          Add an email link or a form here when you are ready.
+        </p>
+        <a class="link" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Your name. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
